@@ -1,0 +1,10 @@
+﻿image_name,image_path,detected_class_id,detected_class_name,confidence,orig_x1,orig_y1,orig_x2,orig_y2,expand_x1,expand_y1,expand_x2,expand_y2,crop_success,output_file,fail_reason
+6.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\6.jpg,0,flame,0.011623,125,3225,3468,4992,0,2783,3648,5434,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\flame\6_cls0_000001.jpg,
+7.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\7.jpg,0,flame,0.011613,284,2092,2316,3519,0,1735,2824,3876,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\flame\7_cls0_000002.jpg,
+8.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\8.jpg,,,,,,,,,,,,False,,no_detection
+880.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\880.jpg,1,glint,0.013951,5,75,2190,3297,0,0,2736,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\glint\880_cls1_000004.jpg,
+893.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\893.jpg,1,glint,0.014408,3862,86,5456,3543,3464,0,5456,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\glint\893_cls1_000005.jpg,
+897.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\897.jpg,1,glint,0.027952,0,204,1593,3443,0,0,1991,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\glint\897_cls1_000006.jpg,
+9.png,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\9.png,0,flame,0.011487,16,919,1716,1355,0,810,2106,1404,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\flame\9_cls0_000007.jpg,
+900.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\900.jpg,1,glint,0.016638,0,60,1726,3475,0,0,2158,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\glint\900_cls1_000008.jpg,
+907.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\907.jpg,1,glint,0.011302,4111,1500,5454,3183,3775,1079,5456,3604,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_last_conf001\glint\907_cls1_000009.jpg,

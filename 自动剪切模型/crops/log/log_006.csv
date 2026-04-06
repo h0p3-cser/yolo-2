@@ -1,0 +1,14 @@
+﻿image_name,image_path,detected_class_id,detected_class_name,confidence,orig_x1,orig_y1,orig_x2,orig_y2,expand_x1,expand_y1,expand_x2,expand_y2,crop_success,output_file,fail_reason
+19.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\19.jpg,1,glint,0.01062,1598,1866,4498,2881,873,1612,5223,3135,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\19_cls1_000001.jpg,
+20.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\20.jpg,0,flame,0.011054,1911,352,3990,1863,1391,0,4128,2241,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\flame\20_cls0_000002.jpg,
+22.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\22.jpg,,,,,,,,,,,,False,,no_detection
+23.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\23.jpg,,,,,,,,,,,,False,,no_detection
+6.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\6.jpg,1,glint,0.010165,193,4566,2873,5472,0,4340,3543,5472,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\6_cls1_000005.jpg,
+7.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\7.jpg,0,flame,0.013549,1203,2037,2160,3095,964,1773,2399,3359,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\flame\7_cls0_000006.jpg,
+8.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\8.jpg,,,,,,,,,,,,False,,no_detection
+880.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\880.jpg,1,glint,0.020125,0,49,1440,3323,0,0,1800,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\880_cls1_000008.jpg,
+893.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\893.jpg,1,glint,0.011896,3966,303,5454,3401,3594,0,5456,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\893_cls1_000009.jpg,
+897.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\897.jpg,1,glint,0.012183,0,204,1637,3346,0,0,2046,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\897_cls1_000010.jpg,
+9.png,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\9.png,0,flame,0.01124,46,866,2002,1335,0,749,2106,1404,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\flame\9_cls0_000011.jpg,
+900.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\900.jpg,1,glint,0.014992,0,83,1620,3334,0,0,2025,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\900_cls1_000012.jpg,
+907.jpg,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\dataset\images\val\907.jpg,1,glint,0.021143,4320,421,5456,3107,4036,0,5456,3632,True,C:\Users\Administrator\Desktop\机器学习版本记录\自动剪切模型\crops\test_v12_best_conf001\glint\907_cls1_000013.jpg,
